@@ -17,18 +17,20 @@
 !/data/
 !/distribution/
 
-# Публичные инструкции и сводка испытаний. Логи и планы остаются локально.
+# Публичная документация. Исходные Word-файлы и материалы защиты хранятся отдельно.
 !/docs/
 /docs/*
 !/docs/integration.md
 !/docs/signature_sources.md
 !/docs/testing.md
-!/ReadMeToo_Lab6.md
-!/resheto-graph-guide.pdf
-
-# ПМИ и протокол предварительных испытаний.
-!/docs/ПМИ_АС_Решето.docx
-!/docs/Протокол_предварительных_испытаний_АС_Решето.docx
+!/docs/docx/
+/docs/docx/*
+!/docs/docx/*.docx
+!/docs/defense/
+/docs/defense/*
+!/docs/defense/*.md
+!/docs/defense/*.pdf
+~$*.docx
 
 # Генерируемые файлы при сборке внутри разрешённых каталогов.
 build/
